@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataFolio | Data Analysis Portfolio</title>
+    <link rel="icon" type="image/png" href="https://img.icons8.com/ios-filled/50/38bdf8/bar-chart.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 nav-blur px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="p-1.5 bg-sky-500 rounded-lg"><i data-lucide="bar-chart-3" class="w-5 h-5 text-white"></i></div>
+                <span class="text-xl font-extrabold tracking-tight">DataFolio</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#contact" class="bg-sky-600 hover:bg-sky-500 text-white px-6 py-2.5 rounded-full transition shadow-lg shadow-sky-500/20">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="relative min-h-screen flex items-center justify-center hero-glow pt-20 px-6">
+        <div class="max-w-5xl text-center">
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight leading-tight">
+                Turning Complex Data into <span class="text-gradient">Actionable Insights.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-2xl mb-12 leading-relaxed max-w-3xl mx-auto">
+                Hi, I'm <span class="text-white font-semibold">Wahidullah Omari</span>. I specialize in end-to-end data analysis, from deep cleaning in SQL and Python to building high-impact dashboards that drive smarter decisions.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#projects" class="bg-sky-600 hover:bg-sky-500 px-10 py-4 rounded-2xl font-bold transition flex items-center justify-center gap-2 shadow-xl shadow-sky-600/20">
+                    View Case Studies
+                </a>
+                <a href="Wahidullah_Omari_CV.pdf" download="Wahidullah_Omari_CV" class="glass-card px-10 py-4 rounded-2xl font-bold hover:bg-white/5 transition flex items-center justify-center gap-2">
+                    Download Resume <i data-lucide="download" class="w-5 h-5"></i>
+                </a>
+            </div>
+
+          <div class="grid grid-cols-3 gap-8 mt-24 border-t border-white/10 pt-12">
+    
+    <div class="group">
+        <a href="https://tr.linkedin.com/in/wahidullah-omari-505150259" target="_blank" class="no-underline block transition-transform group-hover:-translate-y-1 text-center">
+            <div class="text-4xl font-extrabold text-white group-hover:text-sky-400 flex items-center justify-center gap-2 transition">
+                <i data-lucide="linkedin" class="w-8 h-8"></i> Profile
+            </div>
+            <div class="text-gray-500 text-[10px] mt-1 uppercase tracking-widest group-hover:text-sky-300 transition font-bold">
+                EXPERIENCED
+            </div>
+        </a>
+    </div>
+
+    <div class="group">
+        <a href="https://github.com/wahidullahomari/Data-Analyst" target="_blank" class="no-underline block transition-transform group-hover:-translate-y-1 text-center">
+            <div class="text-4xl font-extrabold text-white group-hover:text-sky-400 flex items-center justify-center gap-2 transition">
+                More <i data-lucide="github" class="w-8 h-8"></i>
+            </div>
+            <div class="text-gray-500 text-[10px] mt-1 uppercase tracking-widest group-hover:text-sky-300 transition font-bold">
+                GITHUB REPOS
+            </div>
+        </a>
+    </div>
+
+    <div class="text-center">
+        <div class="text-4xl font-extrabold text-white">100%</div>
+        <div class="text-gray-500 text-[10px] mt-1 uppercase tracking-widest font-bold">
+            SATISFACTION
+        </div>
+    </div>
+</div> 
+    <section id="skills" class="py-32 px-6 bg-slate-950/40">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-extrabold mb-20">Technical <span class="text-sky-400">Toolkit</span></h2>
+            <div class="grid md:grid-cols-2 gap-10 text-left">
+                <div class="glass-card p-10">
+                    <div class="flex items-center gap-4 mb-8"><i data-lucide="database" class="text-sky-400"></i><h3 class="text-2xl font-bold">Data Analysis</h3></div>
+                    <div class="space-y-6">
+                        <div><span>Python (Pandas, NumPy)</span><div class="progress-bar"><div class="progress-fill" data-percent="95%"></div></div></div>
+                        <div><span>SQL (MySQL)</span><div class="progress-bar"><div class="progress-fill" data-percent="90%"></div></div></div>
+                    </div>
+                </div>
+                <div class="glass-card p-10">
+                    <div class="flex items-center gap-4 mb-8"><i data-lucide="bar-chart" class="text-indigo-400"></i><h3 class="text-2xl font-bold">Visualization</h3></div>
+                    <div class="space-y-6">
+                        <div><span>Power BI / Tableau</span><div class="progress-bar"><div class="progress-fill purple" data-percent="90%"></div></div></div>
+                        <div><span>Matplotlib, Seaborn</span><div class="progress-bar"><div class="progress-fill purple" data-percent="85%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <h2 class="text-4xl font-extrabold">Featured <span class="text-sky-400">Projects</span></h2>
+                <div class="flex gap-3 bg-white/5 p-1.5 rounded-2xl border border-white/10">
+                    <button onclick="filterProjects('all')" class="filter-btn active">All</button>
+                    <button onclick="filterProjects('python')" class="filter-btn">Python</button>
+                    <button onclick="filterProjects('sql')" class="filter-btn">SQL</button>
+                    <button onclick="filterProjects('powerbi')" class="filter-btn">Power BI</button>
+                </div>
+            </div>
+
+            <div id="projectGrid" class="grid md:grid-cols-2 gap-12">
+                <a href="https://github.com/wahidullahomari/Data-Analyst/blob/main/Ecommerce_Python%20Analysis.ipynb" target="_blank" class="no-underline">
+                <div class="project-item python" data-category="python">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="h-64 bg-slate-800"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-700"></div>
+                        <div class="p-8">
+                            <span class="text-xs font-black text-sky-400 uppercase">Python / ML</span>
+                            <h3 class="text-2xl font-bold mt-2">Ecommerce Analysis</h3>
+                        </div>
+                    </div>
+                </div>
+                </a>
+                <div class="project-item sql" data-category="sql">
+                    <a href="https://github.com/wahidullahomari/Data-Analyst/blob/main/Retails%20sales%20analysis%20MySQL.sql" target="_blank" class="no-underline">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="h-64 bg-slate-800"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=800" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-700"></div>
+                        <div class="p-8">
+                            <span class="text-xs font-black text-sky-400 uppercase">SQL / Databases</span>
+                            <h3 class="text-2xl font-bold mt-2">Retail Sales Analysis</h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+                
+                <div class="project-item powerbi" data-category="powerbi">
+                <a href="https://github.com/wahidullahomari/Data-Analyst/blob/main/Retails%20sales%20analysis%20MySQL.sql" target="_blank" class="no-underline">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="h-64 bg-slate-800"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-700"></div>
+                        <div class="p-8">
+                            <span class="text-xs font-black text-sky-400 uppercase">Power BI</span>
+                            <h3 class="text-2xl font-bold mt-2">Online Sales Dashboard</h3>
+                        </div>
+                    </div>
+                    </a>    
+                </div>            
+                <div class="project-item python" data-category="python">
+                 <a href="https://github.com/wahidullahomari/Data-Analyst/blob/main/Retails%20sales%20analysis%20MySQL.sql" target="_blank" class="no-underline">
+
+                    <div class="glass-card overflow-hidden group">
+                        <div class="h-64 bg-slate-800"><img src="https://images.unsplash.com/photo-1527474305487-b87b222841cc?w=800" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-700"></div>
+                        <div class="p-8">
+                            <span class="text-xs font-black text-sky-400 uppercase">Python</span>
+                            <h3 class="text-2xl font-bold mt-2">Online Retials Analysis</h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-2xl mx-auto glass-card p-12 text-center">
+            <h2 class="text-4xl font-extrabold mb-6">Let's work together</h2>
+            <form action="https://formspree.io/f/mldqqpvk" method="POST" class="space-y-5 text-left">
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-gray-400 ml-2">Your Email</label>
+                    <input type="email" name="email" placeholder="email@example.com" required class="form-input">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-gray-400 ml-2">Your Message</label>
+                    <textarea name="message" placeholder="Tell me about your project..." rows="5" required class="form-input"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
